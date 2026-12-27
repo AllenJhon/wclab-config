@@ -82,87 +82,87 @@
     },
     {
       "id": "wx81_home",
-      "title": "补充 · 首页与通知",
+      "title": "首页与通知",
       "symbol": "house"
     },
     {
       "id": "wx81_messages",
-      "title": "补充 · 聊天与转发",
+      "title": "聊天与转发",
       "symbol": "message"
     },
     {
       "id": "wx81_groups",
-      "title": "补充 · 群聊与联系人",
+      "title": "群聊与联系人",
       "symbol": "person.2"
     },
     {
       "id": "wx81_alarm",
-      "title": "补充 · 提醒与闹钟",
+      "title": "提醒与闹钟",
       "symbol": "alarm"
     },
     {
       "id": "wx81_search",
-      "title": "补充 · 搜索与翻译",
+      "title": "搜索与翻译",
       "symbol": "magnifyingglass"
     },
     {
       "id": "wx81_call",
-      "title": "补充 · 语音与视频通话",
+      "title": "语音与视频通话",
       "symbol": "phone"
     },
     {
       "id": "wx81_talk",
-      "title": "补充 · 录音与转文字",
+      "title": "录音与转文字",
       "symbol": "waveform"
     },
     {
       "id": "wx81_dictate",
-      "title": "补充 · 听写与方言",
+      "title": "听写与方言",
       "symbol": "mic"
     },
     {
       "id": "wx81_camera",
-      "title": "补充 · 相机与扫一扫",
+      "title": "相机与扫一扫",
       "symbol": "camera"
     },
     {
       "id": "wx81_album",
-      "title": "补充 · 相册与图片编辑",
+      "title": "相册与图片编辑",
       "symbol": "photo"
     },
     {
       "id": "wx81_emoji",
-      "title": "补充 · 表情管理",
+      "title": "表情管理",
       "symbol": "face.smiling"
     },
     {
       "id": "wx81_ai",
-      "title": "补充 · 问小微",
+      "title": "问小微",
       "symbol": "sparkles"
     },
     {
       "id": "wx81_fav",
-      "title": "补充 · 收藏与笔记",
+      "title": "收藏与笔记",
       "symbol": "bookmark"
     },
     {
       "id": "wx81_mom",
-      "title": "补充 · 朋友圈与实况照片",
+      "title": "朋友圈与实况照片",
       "symbol": "photo.on.rectangle"
     },
     {
       "id": "wx81_status",
-      "title": "补充 · 微信状态",
+      "title": "微信状态",
       "symbol": "person.crop.circle"
     },
     {
       "id": "wx81_video",
-      "title": "补充 · 视频号与直播",
+      "title": "视频号与直播",
       "symbol": "play.rectangle"
     },
     {
       "id": "wx81_backup",
-      "title": "补充 · 存储与迁移",
+      "title": "存储与迁移",
       "symbol": "externaldrive"
     },
     {
