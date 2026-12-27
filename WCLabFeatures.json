@@ -167,32 +167,32 @@
     },
     {
       "id": "wx81_new_everyday",
-      "title": "8.0.81 新见 · 聊天、收藏与发现",
+      "title": "聊天、收藏与发现",
       "symbol": "bubble.left.and.bubble.right"
     },
     {
       "id": "wx81_new_finder",
-      "title": "8.0.81 新见 · 视频号与秒剪",
+      "title": "视频号与秒剪",
       "symbol": "play.rectangle"
     },
     {
       "id": "wx81_new_live",
-      "title": "8.0.81 新见 · 直播与镜头",
+      "title": "直播与镜头",
       "symbol": "video"
     },
     {
       "id": "wx81_new_scan",
-      "title": "8.0.81 新见 · 扫一扫与识别",
+      "title": "扫一扫与识别",
       "symbol": "viewfinder"
     },
     {
       "id": "wx81_new_commerce",
-      "title": "8.0.81 新见 · 广告与交易组件",
+      "title": "广告与交易组件",
       "symbol": "cart"
     },
     {
       "id": "wx81_new_tech",
-      "title": "8.0.81 新见 · 系统、统计与诊断",
+      "title": "系统、统计与诊断",
       "symbol": "gearshape"
     }
   ],
